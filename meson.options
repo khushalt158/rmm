@@ -1,0 +1,4 @@
+option('client', type: 'boolean', value: true)
+option('server', type: 'boolean', value: true)
+option('client_ui', type: 'boolean', value: true)
+option('server_ui', type: 'boolean', value: true)

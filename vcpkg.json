@@ -1,0 +1,14 @@
+{
+  "name": "rmm",
+  "version": "0.1.0",
+  "dependencies": [
+	"pkgconf",
+    "sdl2",
+    "libuv",
+    "openssl",
+    "sqlite3",
+    "protobuf-c",
+    "zstd"
+  ],
+  "builtin-baseline": "42e4e33e1505c9f47b58c21e0f557c1571b751ee"
+}
