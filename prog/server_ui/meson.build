@@ -5,8 +5,5 @@ executable(
     ],
     dependencies: [
         common_dep,
-        nuklear_dep,
-        sdl_dep,
-        opengl_dep,
     ],
 )
