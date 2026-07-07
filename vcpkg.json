@@ -2,7 +2,7 @@
   "name": "rmm",
   "version": "0.1.0",
   "dependencies": [
-	"pkgconf",
+    "pkgconf",
     "sdl2",
     "libuv",
     "openssl",

@@ -1,27 +1,27 @@
 uv_dep = dependency(
-  'libuv',
+    'libuv',
 )
 
 protobuf_dep = dependency(
-  'protobuf',
+    'protobuf',
 )
 
 sqlite_dep = dependency(
-  'sqlite3',
+    'sqlite3',
 )
 
 openssl_dep = dependency(
-  'openssl',
+    'openssl',
 )
 
 # threads_dep = dependency('threads')
 
 zstd_dep = dependency(
-  'libzstd',
+    'libzstd',
 )
 
 sdl_dep = dependency(
-  'sdl2',
+    'sdl2',
 )
 
 opengl_dep = dependency('gl')
