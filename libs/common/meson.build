@@ -2,7 +2,7 @@ common_inc = include_directories('.')
 
 common_lib = static_library(
     'common',
-    ['logging.c'],
+    ['logger.c'],
     dependencies: [
         log_dep,
     ]

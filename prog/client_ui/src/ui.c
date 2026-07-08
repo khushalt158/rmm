@@ -1,5 +1,6 @@
 #include "ui.h"
 #include "nuklear.h"
+#include "logger.h"
 
 void ui_draw(struct nk_context *ctx)
 {
@@ -13,11 +14,11 @@ void ui_draw(struct nk_context *ctx)
         nk_label(ctx, "Remote Monitoring Manager", NK_TEXT_LEFT);
 
         if (nk_button_label(ctx, "Clients")) {
-            /* ... */
+            log_info("Clients button clicked");
         }
 
         if (nk_button_label(ctx, "Logs")) {
-            /* ... */
+            log_info("Logs button clicked");
         }
     }
 
